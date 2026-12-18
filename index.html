@@ -131,6 +131,9 @@
     html.dark .pubtag.first { background: rgba(240,100,150,.16); color: #f39bbd; }
     html.dark mark { background: rgba(127,194,184,.3); color: inherit; }
     html.dark .pubempty { color: #9aa3a0; }
+    /* ---- design9: morphing dots after the intro ---- */
+    .dotmorph { position: relative; margin: 28px auto 0; padding: 0 10px; }
+    .dm-canvas { display: block; width: 100%; height: clamp(220px, 30vw, 330px); touch-action: pan-y; }
   </style>
   <script>
     // dark by default; only a visitor who picked light sees light
@@ -170,6 +173,8 @@
       <br>
       My other research interests include systems neuroscience—where I helped build and actively maintain the <a href="https://yalebrainatlas.github.io/YaleBrainAtlas/" target="_blank">Yale Brain Atlas</a>—and cognitive psychology, where I helped identify <a href="https://news.mit.edu/2020/warning-labels-fake-news-trustworthy-0303" target="_blank">the implied truth effect</a>.
   </div>
+<!-- design9: dots that morph between a network, a lipid and a brain -->
+<div class="dotmorph" id="dotmorph"></div>
 </div>
 
 
@@ -638,6 +643,7 @@ Spencer D D
     try { localStorage.setItem("theme", dark ? "dark" : "light"); } catch (e) {}
   });
 </script>
+<script src="dotmorph.js"></script>
 </body>
 
 </html>
